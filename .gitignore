@@ -1,0 +1,22 @@
+# secrets / local data
+.env
+data/
+*.db
+*.sqlite3
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# report build temp
+_doc.html
+_doc_raw.pdf
+__pycache__/
+
+# os
+.DS_Store
+Thumbs.db
